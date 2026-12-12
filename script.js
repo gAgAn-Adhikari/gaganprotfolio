@@ -72,63 +72,78 @@
       tags: ["C", "Microcontrollers", "PWM", "Lab reports"],
       url: "https://github.com/gAgAn-Adhikari/LABWORKS-AND-PROJECTS/tree/main/EMBEDDED_PROJECTS"
     },
+    "fika-ride": {
+      eyebrow: "PROJECT NOTE / 02 · TEAM BUILD",
+      title: "Fika Ride: ESP-NOW walkie-talkie",
+      copy: "SICK x Atech Buildathon-winning team project: two Atech 14-port boards communicate directly over ESP-NOW for push-to-talk voice, link-quality status, and remote song playback. This is collaborative work; see the repository README for all team credits.",
+      tags: ["ESP-NOW", "Atech SDK", "Push-to-talk", "Team project"],
+      url: "https://github.com/gAgAn-Adhikari/Fika_Ride"
+    },
+    "seminar-store": {
+      eyebrow: "PROJECT NOTE / 03 · FRONT-END",
+      title: "Gadget Store storefront mockup",
+      copy: "Seminar entry-ticket project: a static gadget catalog and sample cart built with HTML and CSS. Filtering/cart controls are visual only; there is no JavaScript cart logic, server, checkout, or payment processing.",
+      tags: ["HTML", "CSS", "Static UI", "Seminar project"],
+      url: "https://github.com/gAgAn-Adhikari/Seminar1"
+    },
     "atmega-sensors": {
-      eyebrow: "PROJECT NOTE / 02 · EMBEDDED",
+      eyebrow: "PROJECT NOTE / 04 · EMBEDDED",
       title: "ATmega328P multisensor monitor",
       copy: "AVR C firmware for an ATmega328P that cycles through LM35 temperature, PIR motion, and soil-moisture readings. It displays values on a 16x2 LCD and uses red/blue LEDs and a buzzer for alerts. Calibrate thresholds and the moisture mapping for your hardware.",
       tags: ["ATmega328P", "AVR C", "Sensors", "LCD"],
       url: "https://github.com/gAgAn-Adhikari/atmega328p-multisensor"
     },
     "esp32-board": {
-      eyebrow: "PROJECT NOTE / 03 · HARDWARE / WIP",
+      eyebrow: "PROJECT NOTE / 05 · HARDWARE / WIP",
       title: "ESP32-S3 USB development board",
       copy: "KiCad schematic and PCB design for an ESP32-S3-WROOM-1 board with USB-C, CH340C USB-to-serial, a 3.3V regulator, buttons, and headers. The design is work in progress and has not been DRC-checked or hardware-tested.",
       tags: ["ESP32-S3", "KiCad", "USB-C", "WIP"],
       url: "https://github.com/gAgAn-Adhikari/esp32-s3-usb-dev-board"
     },
     "stm32-rtos": {
-      eyebrow: "PROJECT NOTE / 04 · EMBEDDED SOFTWARE",
+      eyebrow: "PROJECT NOTE / 06 · EMBEDDED SOFTWARE",
       title: "STM32WBA LED and button demo",
       copy: "Application-level CMSIS-RTOS2 sample for a NUCLEO-WBA25CE1: separate tasks blink the blue and green LEDs at different intervals, while the B1 button interrupt signals a task to toggle the red LED. Generated HAL/BSP dependencies are not bundled.",
       tags: ["STM32WBA", "FreeRTOS", "CMSIS-RTOS2", "C"],
       url: "https://github.com/gAgAn-Adhikari/stm32wba-freertos-led-demo"
-    },    "circuits": {
-      eyebrow: "PROJECT NOTE / 05 · DIGITAL CIRCUITS",
+    },
+    "circuits": {
+      eyebrow: "PROJECT NOTE / 07 · DIGITAL CIRCUITS",
       title: "Full adder & dice roller",
       copy: "Digital-circuit coursework documented in your repository's digital-circuits section. The available report is titled around a full adder with modes and a dice roller.",
       tags: ["Digital logic", "Full adder", "Dice roller"],
       url: "https://github.com/gAgAn-Adhikari/LABWORKS-AND-PROJECTS/tree/main/DIGITAL_CIRCUITS"
     },
     "voting": {
-      eyebrow: "PROJECT NOTE / 06 · C",
+      eyebrow: "PROJECT NOTE / 08 · C",
       title: "Voting system",
       copy: "A terminal-based voting program with separate voter and election-commission flows. Voters use voter IDs, the election-commission side is protected by a code, and the program makes results available to users.",
       tags: ["C", "Console application", "Menu logic"],
       url: "https://github.com/gAgAn-Adhikari/voting-system"
     },
     "rock-paper": {
-      eyebrow: "PROJECT NOTE / 10 · PYTHON",
+      eyebrow: "PROJECT NOTE / 09 · PYTHON",
       title: "Rock–Paper–Scissors",
       copy: "A desktop game built with Python and Tkinter. The GUI script tracks player and computer points, displays each round's result, offers a reset button, and lets the user switch between dark and light themes.",
       tags: ["Python", "Tkinter", "Random choice", "GUI"],
       url: "https://github.com/gAgAn-Adhikari/rock_paper"
     },
     "shopping": {
-      eyebrow: "PROJECT NOTE / 08 · PYTHON",
+      eyebrow: "PROJECT NOTE / 10 · PYTHON",
       title: "Shopping-list manager",
       copy: "A small command-line program that asks for a list title, lets the user add items, prints the current list, and outputs the completed list at the end. A simple exercise in loops, lists and input validation.",
       tags: ["Python", "Lists", "Loops", "CLI"],
       url: "https://github.com/gAgAn-Adhikari/LABWORKS-AND-PROJECTS/tree/main/FUNDAMENTAL-PROGRAMMING/PROJECT1_SHOPPING%20CART"
     },
     "test-subjects": {
-      eyebrow: "PROJECT NOTE / 09 · PYTHON",
+      eyebrow: "PROJECT NOTE / 11 · PYTHON",
       title: "Test-subject registry",
       copy: "A menu-based record tool to register a subject number and a time in minutes, list stored records, and read data from or write data to a text file.",
       tags: ["Python", "Functions", "File I/O", "Data records"],
       url: "https://github.com/gAgAn-Adhikari/LABWORKS-AND-PROJECTS/tree/main/FUNDAMENTAL-PROGRAMMING/PROJECT2_TIME_LAP_BETWEEN_EXERCISE"
     },
     "social-graph": {
-      eyebrow: "PROJECT NOTE / 07 · PYTHON",
+      eyebrow: "PROJECT NOTE / 12 · PYTHON",
       title: "Social graph explorer",
       copy: "A command-line graph exercise that stores connections between suspects and accomplices, finds potential indirect accomplices from known relationships, and saves or loads the graph with Python pickle.",
       tags: ["Python", "Graph relationships", "Sets", "Pickle"],
