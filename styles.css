@@ -209,3 +209,28 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--coral); outline
   *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+.visual-sensors { background: #252b25; color: #d6e8c2; }
+.sensor-panel { width: min(78%, 360px); padding: 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; background: #1f251e; border: 1px solid #718a5c; box-shadow: 8px 10px 0 rgba(26,35,25,.2); transform: rotate(-3deg); font: .62rem var(--font-mono); }
+.sensor-panel-top, .sensor-panel-bottom { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: 8px; padding: 3px 1px 8px; border-bottom: 1px solid #505d48; letter-spacing: .06em; }
+.sensor-panel-bottom { padding: 8px 1px 2px; border-top: 1px solid #505d48; border-bottom: 0; font-size: .55rem; }
+.sensor-reading { display: grid; gap: 4px; padding: 10px; background: #30382d; border: 1px solid #505d48; }
+.sensor-reading strong { color: var(--accent); font-size: 1.25rem; font-weight: 500; }
+.sensor-reading small { color: #d6e8c2; font-size: .52rem; letter-spacing: .07em; }
+.visual-esp32 { background: #f7c9ad; color: #5b382c; }
+.esp-board { width: 76%; height: 142px; position: relative; border: 2px solid #355647; border-radius: 12px; background: #67866a; box-shadow: 8px 10px 0 rgba(53,86,71,.18); transform: rotate(-4deg); }
+.esp-board::before { content: ""; position: absolute; inset: 9px; border: 1px dashed rgba(255,240,217,.5); border-radius: 7px; }
+.esp-module { position: absolute; left: 27%; top: 20%; width: 47%; height: 40%; display: grid; place-items: center; background: #29352f; color: #e2ecd9; border: 2px solid #b2c2a7; font: .72rem var(--font-mono); letter-spacing: .05em; }
+.esp-serial { position: absolute; right: 6%; bottom: 12%; padding: 5px 7px; background: #d8d1b9; border: 1px solid #5b382c; font: .53rem var(--font-mono); }
+.esp-regulator { position: absolute; left: 7%; bottom: 13%; padding: 5px 7px; background: #d8d1b9; border: 1px solid #5b382c; font: .53rem var(--font-mono); }
+.esp-usb { position: absolute; left: -9px; top: 39%; padding: 7px 4px; background: #fff0d9; border: 2px solid #5b382c; border-radius: 4px; font: .44rem var(--font-mono); writing-mode: vertical-rl; }
+.esp-pad { position: absolute; top: 15%; width: 5px; height: 70%; background: #d3b56c; box-shadow: 0 11px #d3b56c, 0 22px #d3b56c, 0 33px #d3b56c, 0 44px #d3b56c, 0 55px #d3b56c; }
+.pad-a { left: 4%; }.pad-b { right: 4%; }
+.visual-rtos { background: #c8d8fa; color: #263c6a; }
+.rtos-panel { width: 78%; padding: 15px; background: #20273b; color: #d3e2ff; border-radius: 6px; box-shadow: 0 14px 35px rgba(37,59,104,.22); font: .62rem/1.6 var(--font-mono); transform: rotate(2deg); }
+.rtos-heading { padding-bottom: 8px; border-bottom: 1px solid rgba(211,226,255,.25); font-size: .58rem; letter-spacing: .07em; }
+.rtos-task { display: flex; justify-content: space-between; gap: 10px; padding: 7px 0; border-bottom: 1px solid rgba(211,226,255,.16); }
+.rtos-task span { display: flex; align-items: center; gap: 7px; }
+.rtos-task i { width: 7px; height: 7px; border-radius: 50%; background: #8dbb75; }
+.rtos-task code { color: #b6cdfd; font: inherit; }
+.rtos-event { margin-top: 9px; color: #b6cdfd; font-size: .55rem; }
