@@ -16,6 +16,9 @@ Personal portfolio website for Gagan Adhikari, a Computer Science & Engineering 
 ## Project topics showcased
 
 - Embedded-systems lab work and microcontroller coursework
+- ATmega328P multisensor firmware for temperature, motion, and soil-moisture readings
+- ESP32-S3 USB development-board design in KiCad (work in progress)
+- STM32WBA FreeRTOS LED and button demo
 - Digital circuits: full adder and dice roller report
 - C voting-system program
 - Python Rock–Paper–Scissors GUI
