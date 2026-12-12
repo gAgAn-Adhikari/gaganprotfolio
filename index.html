@@ -98,13 +98,13 @@
         </div>
         <div class="project-toolbar reveal">
           <div class="filter-group" role="group" aria-label="Filter projects">
-            <button class="filter-chip is-active" data-filter="all" type="button" aria-pressed="true">All <span>07</span></button>
+            <button class="filter-chip is-active" data-filter="all" type="button" aria-pressed="true">All <span>10</span></button>
             <button class="filter-chip" data-filter="embedded" type="button" aria-pressed="false">Embedded</button>
             <button class="filter-chip" data-filter="circuits" type="button" aria-pressed="false">Circuits</button>
             <button class="filter-chip" data-filter="c" type="button" aria-pressed="false">C</button>
             <button class="filter-chip" data-filter="python" type="button" aria-pressed="false">Python</button>
           </div>
-          <span class="mono-note"><span id="visible-count">07</span> PROJECTS IN THE NOTEBOOK</span>
+          <span class="mono-note"><span id="visible-count">10</span> PROJECTS IN THE NOTEBOOK</span>
         </div>
 
         <div class="project-grid" id="project-grid">
@@ -124,10 +124,21 @@
             </div>
           </article>
 
-          <article class="project-card reveal" data-category="circuits embedded" data-project="circuits">
+          <article class="project-card reveal" data-category="embedded c" data-project="atmega-sensors">
+            <div class="project-visual visual-sensors" aria-hidden="true"><div class="visual-caption">AVR C / SENSOR MONITOR</div><div class="sensor-panel"><div class="sensor-panel-top"><span>ATMEGA328P</span><span>16 MHz</span></div><div class="sensor-reading"><strong>24.8</strong><small>LM35 / TEMP</small></div><div class="sensor-reading"><strong>42%</strong><small>SOIL / ADC5</small></div><div class="sensor-panel-bottom"><span>PIR / READY</span><span>LCD / 16x2</span></div></div><span class="visual-number">02</span></div>
+            <div class="project-info"><div class="project-meta"><span>EMBEDDED SYSTEMS</span><span>AVR C</span></div><h3>ATmega328P multisensor monitor</h3><p>Firmware cycles through LM35 temperature, PIR motion, and soil-moisture readings, with a 16x2 LCD and LED/buzzer alerts.</p><div class="tag-row"><span>ATmega328P</span><span>AVR C</span><span>Sensors</span></div><div class="project-links"><button class="quick-view" type="button" data-open-project="atmega-sensors">Sneak peek <span>↗</span></button><a href="https://github.com/gAgAn-Adhikari/atmega328p-multisensor" target="_blank" rel="noreferrer">Repository ↗</a></div></div>
+          </article>
+          <article class="project-card reveal" data-category="embedded circuits" data-project="esp32-board">
+            <div class="project-visual visual-esp32" aria-hidden="true"><div class="visual-caption">KICAD / BOARD DESIGN</div><div class="esp-board"><div class="esp-usb">USB-C</div><div class="esp-module">ESP32-S3</div><div class="esp-serial">CH340C</div><div class="esp-regulator">3V3</div><i class="esp-pad pad-a"></i><i class="esp-pad pad-b"></i></div><span class="visual-number">03</span></div>
+            <div class="project-info"><div class="project-meta"><span>HARDWARE DESIGN</span><span>WORK IN PROGRESS</span></div><h3>ESP32-S3 USB development board</h3><p>KiCad design with USB-C, a CH340C USB-to-serial interface, 3.3V regulator, buttons, and expansion headers. Not yet DRC-checked or hardware-tested.</p><div class="tag-row"><span>ESP32-S3</span><span>KiCad</span><span>PCB / WIP</span></div><div class="project-links"><button class="quick-view" type="button" data-open-project="esp32-board">Sneak peek <span>↗</span></button><a href="https://github.com/gAgAn-Adhikari/esp32-s3-usb-dev-board" target="_blank" rel="noreferrer">Repository ↗</a></div></div>
+          </article>
+          <article class="project-card reveal" data-category="embedded c" data-project="stm32-rtos">
+            <div class="project-visual visual-rtos" aria-hidden="true"><div class="visual-caption">CMSIS-RTOS2 / TASKS</div><div class="rtos-panel"><div class="rtos-heading">NUCLEO-WBA25CE1</div><div class="rtos-task"><span><i></i>Blue LED</span><code>100 ms</code></div><div class="rtos-task"><span><i></i>Green LED</span><code>250 ms</code></div><div class="rtos-event">B1 interrupt &rarr; toggle red</div></div><span class="visual-number">04</span></div>
+            <div class="project-info"><div class="project-meta"><span>EMBEDDED SOFTWARE</span><span>FREERTOS</span></div><h3>STM32WBA LED and button demo</h3><p>Application-level CMSIS-RTOS2 sample with independent LED tasks and a user-button interrupt. STM32 HAL/BSP generated dependencies are not bundled.</p><div class="tag-row"><span>STM32WBA</span><span>FreeRTOS</span><span>CMSIS-RTOS2</span></div><div class="project-links"><button class="quick-view" type="button" data-open-project="stm32-rtos">Sneak peek <span>↗</span></button><a href="https://github.com/gAgAn-Adhikari/stm32wba-freertos-led-demo" target="_blank" rel="noreferrer">Repository ↗</a></div></div>
+          </article>          <article class="project-card reveal" data-category="circuits embedded" data-project="circuits">
             <div class="project-visual visual-circuits" aria-hidden="true">
-              <div class="visual-caption">DIGITAL LOGIC / 02</div>
-              <div class="logic-gate gate-a">AND</div><div class="logic-gate gate-b">XOR</div><div class="logic-wire wire-a"></div><div class="logic-wire wire-b"></div><div class="logic-wire wire-c"></div><div class="logic-led led-a"></div><div class="logic-led led-b"></div><span class="visual-number">02</span>
+              <div class="visual-caption">DIGITAL LOGIC / 05</div>
+              <div class="logic-gate gate-a">AND</div><div class="logic-gate gate-b">XOR</div><div class="logic-wire wire-a"></div><div class="logic-wire wire-b"></div><div class="logic-wire wire-c"></div><div class="logic-led led-a"></div><div class="logic-led led-b"></div><span class="visual-number">05</span>
             </div>
             <div class="project-info">
               <div class="project-meta"><span>DIGITAL CIRCUITS</span><span>COURSEWORK</span></div>
@@ -140,7 +151,7 @@
 
           <article class="project-card reveal" data-category="c" data-project="voting">
             <div class="project-visual visual-voting" aria-hidden="true">
-              <div class="terminal-window"><div class="terminal-head"><i></i><i></i><i></i><span>election-console.c</span></div><p><b>&gt;</b> election system</p><p>1. Voter login</p><p>2. Cast vote <span>▌</span></p><p>3. View results</p><div class="terminal-line"></div></div><span class="visual-number">03</span>
+              <div class="terminal-window"><div class="terminal-head"><i></i><i></i><i></i><span>election-console.c</span></div><p><b>&gt;</b> election system</p><p>1. Voter login</p><p>2. Cast vote <span>▌</span></p><p>3. View results</p><div class="terminal-line"></div></div><span class="visual-number">06</span>
             </div>
             <div class="project-info">
               <div class="project-meta"><span>CONSOLE APPLICATION</span><span>C</span></div>
@@ -153,7 +164,7 @@
 
           <article class="project-card reveal" data-category="python" data-project="rock-paper">
             <div class="project-visual visual-game" aria-hidden="true">
-              <div class="game-pill pill-rock">✊</div><div class="game-pill pill-paper">✋</div><div class="game-pill pill-scissors">✌</div><span class="game-vs">VS</span><div class="score-chip">PLAYER 01&nbsp; — &nbsp;COMPUTER</div><span class="visual-number">04</span>
+              <div class="game-pill pill-rock">✊</div><div class="game-pill pill-paper">✋</div><div class="game-pill pill-scissors">✌</div><span class="game-vs">VS</span><div class="score-chip">PLAYER 01&nbsp; — &nbsp;COMPUTER</div><span class="visual-number">07</span>
             </div>
             <div class="project-info">
               <div class="project-meta"><span>DESKTOP GAME</span><span>PYTHON / TKINTER</span></div>
@@ -166,7 +177,7 @@
 
           <article class="project-card reveal" data-category="python" data-project="shopping">
             <div class="project-visual visual-shopping" aria-hidden="true">
-              <div class="paper-list"><div class="paper-title">THE LITTLE LIST</div><p><i></i> oat milk</p><p><i></i> notebook</p><p><i></i> fresh ideas</p><div class="paper-scribble">✓</div></div><span class="visual-number">05</span>
+              <div class="paper-list"><div class="paper-title">THE LITTLE LIST</div><p><i></i> oat milk</p><p><i></i> notebook</p><p><i></i> fresh ideas</p><div class="paper-scribble">✓</div></div><span class="visual-number">08</span>
             </div>
             <div class="project-info">
               <div class="project-meta"><span>CLI UTILITY</span><span>PYTHON</span></div>
@@ -179,7 +190,7 @@
 
           <article class="project-card reveal" data-category="python" data-project="test-subjects">
             <div class="project-visual visual-records" aria-hidden="true">
-              <div class="record-sheet"><div class="record-head">SUBJECT&nbsp;&nbsp; TIME</div><div class="record-row"><span>001</span><span>12 min</span></div><div class="record-row"><span>002</span><span>09 min</span></div><div class="record-row"><span>003</span><span>15 min</span></div><div class="record-footer">READ / WRITE FILE</div></div><span class="visual-number">06</span>
+              <div class="record-sheet"><div class="record-head">SUBJECT&nbsp;&nbsp; TIME</div><div class="record-row"><span>001</span><span>12 min</span></div><div class="record-row"><span>002</span><span>09 min</span></div><div class="record-row"><span>003</span><span>15 min</span></div><div class="record-footer">READ / WRITE FILE</div></div><span class="visual-number">09</span>
             </div>
             <div class="project-info">
               <div class="project-meta"><span>DATA HANDLING</span><span>PYTHON</span></div>
@@ -192,7 +203,7 @@
 
           <article class="project-card reveal" data-category="python" data-project="social-graph">
             <div class="project-visual visual-graph" aria-hidden="true">
-              <svg viewBox="0 0 360 230" role="presentation"><path d="M72 116 L154 58 L247 92 L278 166 L172 186 L72 116 M154 58 L172 186 M247 92 L72 116" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="4 5"/><circle cx="72" cy="116" r="19"/><circle cx="154" cy="58" r="15"/><circle cx="247" cy="92" r="21"/><circle cx="278" cy="166" r="13"/><circle cx="172" cy="186" r="17"/></svg><span class="graph-label">CONNECTIONS / CLUES</span><span class="visual-number">07</span>
+              <svg viewBox="0 0 360 230" role="presentation"><path d="M72 116 L154 58 L247 92 L278 166 L172 186 L72 116 M154 58 L172 186 M247 92 L72 116" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="4 5"/><circle cx="72" cy="116" r="19"/><circle cx="154" cy="58" r="15"/><circle cx="247" cy="92" r="21"/><circle cx="278" cy="166" r="13"/><circle cx="172" cy="186" r="17"/></svg><span class="graph-label">CONNECTIONS / CLUES</span><span class="visual-number">10</span>
             </div>
             <div class="project-info">
               <div class="project-meta"><span>GRAPH / DATA MODEL</span><span>PYTHON</span></div>
