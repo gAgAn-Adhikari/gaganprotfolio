@@ -19,6 +19,7 @@ Personal portfolio website for Gagan Adhikari, a Computer Science & Engineering 
 - ATmega328P multisensor firmware for temperature, motion, and soil-moisture readings
 - ESP32-S3 USB development-board design in KiCad (work in progress)
 - STM32WBA FreeRTOS LED and button demo
+- Scribe-Data open-source contribution: pytest coverage for Unicode data updates
 - Fika Ride: SICK x Atech Buildathon-winning ESP-NOW team project
 - Gadget Store: static HTML/CSS storefront mockup for a seminar project
 - Digital circuits: full adder and dice roller report
@@ -44,3 +45,4 @@ The repository already contains a GitHub Pages workflow under \`.github/workflow
 - [STM32WBA FreeRTOS LED demo](https://github.com/gAgAn-Adhikari/stm32wba-freertos-led-demo) - CMSIS-RTOS2 tasks and button-interrupt example.
 - [Fika Ride](https://github.com/gAgAn-Adhikari/Fika_Ride) - ESP-NOW push-to-talk team project and SICK x Atech Buildathon winner; see repository for team credits.
 - [Gadget Store storefront mockup](https://github.com/gAgAn-Adhikari/Seminar1) - static HTML/CSS catalog and sample cart.
+- [Scribe-Data contribution](https://github.com/gAgAn-Adhikari/Scribe-Data/commit/edc51cb7fb185f7af8c2b840cec6d6f5dac74d96) - pytest coverage for the Unicode update script and a changelog entry.
