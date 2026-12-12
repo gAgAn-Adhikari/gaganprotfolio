@@ -32,3 +32,8 @@ Open \`index.html\` in a browser. The site uses plain HTML, CSS and JavaScript; 
 ## GitHub Pages
 
 The repository already contains a GitHub Pages workflow under \`.github/workflows/\`. Keep the static site files in the repository root so the deployment can serve \`index.html\`.
+## Featured source projects
+
+- [ATmega328P multisensor monitor](https://github.com/gAgAn-Adhikari/atmega328p-multisensor) - AVR C firmware and hardware pin map.
+- [ESP32-S3 USB development board](https://github.com/gAgAn-Adhikari/esp32-s3-usb-dev-board) - KiCad schematic and PCB design (work in progress).
+- [STM32WBA FreeRTOS LED demo](https://github.com/gAgAn-Adhikari/stm32wba-freertos-led-demo) - CMSIS-RTOS2 tasks and button-interrupt example.
