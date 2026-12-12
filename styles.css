@@ -234,3 +234,23 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--coral); outline
 .rtos-task i { width: 7px; height: 7px; border-radius: 50%; background: #8dbb75; }
 .rtos-task code { color: #b6cdfd; font: inherit; }
 .rtos-event { margin-top: 9px; color: #b6cdfd; font-size: .55rem; }
+.visual-fika { background: #becb9e; color: #26352a; }
+.fika-console { width: min(76%, 360px); padding: 15px; background: #1f2825; color: #dce7d4; border: 1px solid #536a4c; box-shadow: 9px 11px 0 rgba(38,53,42,.16); transform: rotate(-2deg); font: .62rem var(--font-mono); }
+.fika-console-top, .fika-link { display: flex; justify-content: space-between; gap: 8px; padding-bottom: 8px; border-bottom: 1px solid rgba(220,231,212,.22); letter-spacing: .06em; }
+.fika-console-top span:last-child { color: #a9bd91; font-size: .53rem; }
+.fika-signal { display: flex; align-items: end; gap: 6px; height: 45px; padding: 12px 0 8px; }
+.fika-signal i { width: 10px; height: 12px; background: #a8c987; border-radius: 2px 2px 0 0; }
+.fika-signal i:nth-child(2) { height: 18px; }.fika-signal i:nth-child(3) { height: 25px; }.fika-signal i:nth-child(4) { height: 32px; }.fika-signal i:nth-child(5) { height: 39px; }
+.fika-link { padding: 8px 0; font-size: .55rem; }.fika-link strong { color: #b7d694; font-size: .62rem; }
+.fika-ptt { margin-top: 11px; padding: 10px; text-align: center; color: #fff1db; background: #a6584e; border-radius: 3px; letter-spacing: .1em; font-size: .57rem; }
+.visual-storefront { background: #e9dfcf; color: #473d35; }
+.store-window { width: 78%; padding: 11px; background: #fbf8f1; border: 1px solid #c8bba7; box-shadow: 8px 10px 0 rgba(71,61,53,.13); transform: rotate(2deg); font: .52rem var(--font-mono); }
+.store-top { display: flex; justify-content: space-between; align-items: center; padding-bottom: 8px; border-bottom: 1px solid #d8cbb8; letter-spacing: .06em; }
+.store-top strong { font: 600 .68rem var(--font-display); letter-spacing: .1em; }
+.store-hero { padding: 15px 8px 12px; background: #e4d7c3; line-height: 1.45; font-size: .62rem; letter-spacing: .06em; }
+.store-hero b { font-size: .86rem; }
+.store-products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 10px 0; }
+.store-products i { height: 32px; border: 1px solid #d8cbb8; background: linear-gradient(145deg, #d6d8cc, #f3eadb); }
+.store-products i:nth-child(2) { background: linear-gradient(145deg, #c8d0d4, #ede3d4); }
+.store-products i:nth-child(3) { background: linear-gradient(145deg, #d7c9b5, #f2e9db); }
+.store-cart { padding-top: 7px; border-top: 1px solid #d8cbb8; text-align: right; font-size: .46rem; }
